@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <h1>Image Gallery</h1>
+
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('anime')">Anime</button>
+    <button onclick="filterImages('tech')">Tech</button>
+    <button onclick="filterImages('food')">Food</button>
+    <button onclick="filterImages('travel')">Travel</button>
+  </div>
+
+  <div class="gallery"></div>
+
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img">
+    <div class="controls">
+      <button onclick="prevImage()">⟨ Prev</button>
+      <button onclick="nextImage()">Next ⟩</button>
+      <button onclick="closeLightbox()">✕ Close</button>
+    </div>
+  </div>
+
+
+
+</body>
+
+</html>

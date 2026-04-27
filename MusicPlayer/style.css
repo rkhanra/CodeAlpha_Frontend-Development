@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Background */
+.bg {
+  position: fixed;
+  width: 120%;
+  height: 120%;
+  top: -10%;
+  left: -10%;
+  background-size: cover;
+  filter: blur(40px) brightness(0.4);
+  z-index: -1;
+}
+
+/* Player */
+.player {
+  width: 360px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+/* Cover */
+.cover {
+  width: 100%;
+  height: 220px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* TEXT FIX */
+h3,
+p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+h3 {
+  margin: 10px 0 4px;
+  font-size: 18px;
+}
+
+p {
+  margin: 0;
+  color: #ccc;
+  font-size: 13px;
+}
+
+/* Progress */
+.progress-container {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: #1db954;
+}
+
+/* Time */
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #ccc;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.controls button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+}
+
+#play {
+  width: 56px;
+  height: 56px;
+  background: #1db954;
+  color: white;
+}
+
+#shuffle.active,
+#repeat.active {
+  color: #1db954;
+}
+
+/* Volume */
+#volume {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Inputs */
+input[type="file"] {
+  width: 100%;
+  margin-top: 8px;
+  padding: 5px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Playlist */
+.playlist {
+  margin-top: 10px;
+  max-height: 130px;
+  overflow-y: auto;
+}
+
+.playlist div {
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.playlist div:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.active-song {
+  background: #1db954;
+}
